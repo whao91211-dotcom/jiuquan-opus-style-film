@@ -67,4 +67,4 @@
 ## 致谢与上游反馈
 
 - 致谢原作者 [@Kevin-730325](https://github.com/Kevin-730325) 开源 [Opus5.5-Promo-skill](https://github.com/Kevin-730325/Opus5.5-Promo-skill)。
-- 我们已整理向后兼容的 `subject_geometry` 构图模式增强建议并向原仓库发起 PR，以便后续创作者在保留原版圆弧工作流的同时，也能更顺畅地制作城市、建筑与风物题材作品。
+- 我们已整理向后兼容的 `subject_geometry` 构图模式增强建议并向原仓库发起 PR：[Kevin-730325/Opus5.5-Promo-skill#1](https://github.com/Kevin-730325/Opus5.5-Promo-skill/pull/1)，以便后续创作者在保留原版圆弧工作流的同时，也能更顺畅地制作城市、建筑与风物题材作品。
