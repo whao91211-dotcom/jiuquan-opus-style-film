@@ -1,0 +1,149 @@
+[
+  {
+    "id": "n01",
+    "filename": "n01_wine_spring.jpg",
+    "polarity": "near-black",
+    "medium": "watercolor",
+    "prompt": "Vintage Chinese watercolor and ink-brush editorial illustration evoking the West Han Wine Spring legend (西汉酒泉胜迹): warm golden-amber wine pouring gracefully from a bronze Han vessel into a clear emerald-rippled stone desert spring in the lower half, clean warm parchment-cream paper negative space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n02",
+    "filename": "n02_mogao_pavilion.jpg",
+    "polarity": "near-black",
+    "medium": "collage",
+    "prompt": "Tactile torn-paper collage and Dunhuang mineral-pigment art showing the iconic red-and-ochre Nine-Story Pavilion (莫高窟九层楼) nestled into sculpted sandy cliffside along the lower half, terracotta, malachite, and subtle gold leaf details beneath clean warm handmade parchment paper sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n03",
+    "filename": "n03_yumen_pass.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_film",
+    "prompt": "35mm analog film photograph of the ancient Han Dynasty Yumen Pass (玉门关小方盘城) weathered rammed-earth desert fortress glowing in warm golden dusk side-light across the lower half, set beneath a clean deep twilight indigo-obsidian sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n04",
+    "filename": "n04_dunhuang_apsaras.jpg",
+    "polarity": "ivory",
+    "medium": "mural",
+    "prompt": "Close-up mineral-pigment mural art-film shot of graceful Dunhuang Flying Apsaras (敦煌飞天) swirling with gold-leaf, vermilion, and malachite silk ribbons across the lower half against deep weathered dark-azurite and charcoal cave plaster across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n05",
+    "filename": "n05_yangguan_woodcut.jpg",
+    "polarity": "near-black",
+    "medium": "woodblock",
+    "prompt": "Vintage hand-carved woodblock print on warm aged ochre-parchment paper depicting an ancient Han Dynasty beacon tower at Yangguan Pass (阳关烽燧) with a delicate wisp of desert smoke on a low sandy ridge in the lower half, clean pale cream paper space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n06",
+    "filename": "n06_suoyang_ruins.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_film",
+    "prompt": "35mm moody twilight film photograph of the dramatic wind-weathered Tang Dynasty earthen walls of Suoyang City Ruins (锁阳城遗址) in warm amber last light along the lower half, beneath a clean deep midnight-indigo desert twilight sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n07",
+    "filename": "n07_crescent_lake.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_film",
+    "prompt": "35mm cinematic analog film photograph of sweeping golden Mingsha sand dunes cradling emerald Crescent Lake (鸣沙山月牙泉) and its lit traditional Chinese pavilion at blue-hour dusk in the lower half, beneath a clean serene deep indigo twilight sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n08",
+    "filename": "n08_yadan_sunset.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_film",
+    "prompt": "35mm cinematic film photograph of dramatic wind-sculpted Dunhuang Yadan (雅丹魔鬼城) sandstone rock formations edge-lit in glowing burnt-orange sunset light across the lower half, beneath a clean deep dusk slate-navy sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n09",
+    "filename": "n09_jinta_forest.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_film",
+    "prompt": "35mm warm analog film photograph of luminous golden autumn Jinta Populus euphratica (金塔胡杨林) trees mirrored in calm dark oasis water across the lower half, set beneath a clean deep twilight indigo sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n10",
+    "filename": "n10_qilian_glacier.jpg",
+    "polarity": "near-black",
+    "medium": "35mm_film",
+    "prompt": "35mm crisp editorial film photograph of majestic snow-capped Qilian Mountain glacial ridges (祁连雪峰) stretching across the lower half in crisp white snow and slate blue-grey rock, beneath a clean luminous pale silver-ivory morning mist sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n11",
+    "filename": "n11_gobi_milkyway.jpg",
+    "polarity": "ivory",
+    "medium": "35mm_astro",
+    "prompt": "35mm long-exposure analog astrophotography of a delicate starry Milky Way arching across a deep clean midnight-indigo sky above the dark low silhouette of the Jiuquan Gobi desert along the lower third, subtle warm horizon glow. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n12",
+    "filename": "n12_niangpi.jpg",
+    "polarity": "ivory",
+    "medium": "food_macro",
+    "prompt": "High-contrast dark-studio 35mm editorial food photograph of glistening golden-yellow Jiuquan Niangpi (酒泉酿皮) wheat noodles drizzled with glossy crimson chili oil, toasted sesame seeds, and chopped greens in a rustic dark stoneware bowl in the lower half, clean deep charcoal-black moody negative space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n13",
+    "filename": "n13_donkey_noodles.jpg",
+    "polarity": "ivory",
+    "medium": "food_macro",
+    "prompt": "High-contrast dark-studio 35mm editorial food photograph of Dunhuang Donkey Meat Yellow Noodles (驴肉黄面) — glossy hand-pulled amber noodles topped with savory braised meat slices and scallions in a dark stoneware bowl in the lower half with delicate steam, clean charcoal-black studio headroom across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n14",
+    "filename": "n14_red_willow_bbq.jpg",
+    "polarity": "ivory",
+    "medium": "food_macro",
+    "prompt": "Moody 35mm editorial food photograph of sizzling lamb skewers threaded on rustic red-willow twigs (红柳烤肉) grilling over glowing crimson-orange charcoal embers with delicate golden sparks in the lower half, clean pitch-charcoal smoky negative space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n15",
+    "filename": "n15_mutton_feast.jpg",
+    "polarity": "ivory",
+    "medium": "food_macro",
+    "prompt": "Atmospheric dark-studio 35mm editorial food photograph of steaming Northwestern hand-pulled mutton and savory braised flatbread (手抓羊肉 / 羊肉焖饼) in rustic warm earthenware in the lower half with soft warm directional rim light, clean deep charcoal negative space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n16",
+    "filename": "n16_apricot_drink.jpg",
+    "polarity": "near-black",
+    "medium": "food_macro",
+    "prompt": "Sunlit editorial macro 35mm film photograph of a clear textured glass of chilled amber Apricot Peel Water (杏皮水) beside fresh golden-blush Li Guang apricots (李广杏) arranged across the lower half, set against a clean luminous warm parchment-cream studio backdrop across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n17",
+    "filename": "n17_guazhou_melon.jpg",
+    "polarity": "near-black",
+    "medium": "food_macro",
+    "prompt": "Sunlit editorial macro 35mm photograph of freshly sliced crisp emerald-jade Guazhou honeydew melon (瓜州蜜瓜) glistening with translucent dew drops across the lower half, set against a clean warm parchment-cream backdrop across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n18",
+    "filename": "n18_mongolian_yurt.jpg",
+    "polarity": "near-black",
+    "medium": "collage",
+    "prompt": "Tactile handmade felt-and-paper editorial collage of a Subei Mongolian white felt yurt (肃北蒙古包) adorned with ochre, crimson, and indigo geometric wool embroidery resting along a steppe ridge in the lower half, beneath clean warm handmade cream paper sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n19",
+    "filename": "n19_kazakh_silver.jpg",
+    "polarity": "ivory",
+    "medium": "craft_macro",
+    "prompt": "Dark-studio macro 35mm editorial photograph of intricately chased Aksai Kazakh silver filigree ornaments (阿克塞哈萨克银饰) catching warm raking metallic rim light across the lower half, against clean deep obsidian-black velvet negative space across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n20",
+    "filename": "n20_wind_turbines.jpg",
+    "polarity": "near-black",
+    "medium": "35mm_film",
+    "prompt": "Minimalist editorial 35mm film photograph of graceful white Jiuquan Gobi wind turbines (酒泉陆上三峡) receding across a low ochre desert horizon along the lower half, beneath a clean pale misty parchment sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  },
+  {
+    "id": "n21",
+    "filename": "n21_solar_tower.jpg",
+    "polarity": "near-black",
+    "medium": "35mm_aerial",
+    "prompt": "Editorial sunlit 35mm film photograph of the gleaming Dunhuang Molten Salt Solar Tower (敦煌超级镜子光热电站) — concentric rings of silver heliostat mirrors radiating around a glowing central tower across pale Gobi sand in the lower half, beneath a clean bright misty ivory desert sky across the upper half. 16:9 widescreen, full-frame natural cinematic composition (NO artificial circular cutout or border), rich tactile analog film grain, zero text, zero watermarks, zero logos."
+  }
+]
